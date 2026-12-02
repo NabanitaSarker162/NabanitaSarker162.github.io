@@ -7,6 +7,14 @@ main:
     doi: https://doi.org/10.1016/j.ijhydene.2026.158021
     notes: Journal article
 
+  - title: "Diagnosing Degradation Mechanisms in Lead-Free RbSn<sub>0.5</sub>Ge<sub>0.5</sub>I<sub>3</sub> Perovskite Solar Cells from Temperature- and Light-Dependent Open-Circuit Voltage with Interpretable Machine Learning"
+    authors: <strong>N. Sarker</strong>, H. Imtiaz
+    conference_short: RSC Adv.
+    conference: RSC Advances, 2026. Accepted. Preprint at arXiv:2611.16750.
+    pdf: https://arxiv.org/abs/2611.16750
+    doi: https://doi.org/10.48550/arXiv.2611.16750
+    notes: Journal article (Accepted)
+
   - title: "Frequency-Selective Base Compensation for Unconditional Stability in a 5 GHz Common-Base RF Power Amplifier"
     authors: T. A. Qavi, E. H. Niha, T. A. Joy, <strong>N. Sarker</strong>, R. H. Palash
     conference_short: ICECE
@@ -18,14 +26,6 @@ main:
     conference_short: ICECE
     conference: 14th International Conference on Electrical and Computer Engineering (ICECE 2026), Dhaka, Bangladesh.
     notes: Accepted
-
-  - title: "Interpretable Machine Learning Diagnosis of Degradation Mechanisms in Lead-Free RbSn<sub>0.5</sub>Ge<sub>0.5</sub>I<sub>3</sub> Solar Cells from Temperature- and Illumination-Dependent Electrical Measurements"
-    authors: <strong>N. Sarker</strong>, H. Imtiaz
-    conference_short: Preprint
-    conference: arXiv:2611.16750, 2026.
-    pdf: https://arxiv.org/abs/2611.16750
-    doi: https://doi.org/10.48550/arXiv.2611.16750
-    notes: Preprint
 
   - title: "Design-Point Transfer With Conformal Calibration for SRAM Reliability Sign-Off Across PVT Conditions"
     authors: <strong>N. Sarker</strong>
