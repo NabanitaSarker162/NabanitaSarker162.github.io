@@ -10,8 +10,7 @@ main:
   - title: "Diagnosing Degradation Mechanisms in Lead-Free RbSn<sub>0.5</sub>Ge<sub>0.5</sub>I<sub>3</sub> Perovskite Solar Cells Using Temperature- and Light-Dependent Open-Circuit Voltage Measurements with Interpretable Machine Learning"
     authors: <strong>N. Sarker</strong>, H. Imtiaz
     conference_short: RSC Adv.
-    conference: RSC Advances, 2026. Preprint at arXiv:2611.16750.
-    pdf: https://arxiv.org/abs/2611.16750
+    conference: RSC Advances, 2026.
     doi: https://doi.org/10.1039/d6ra11136j
     notes: Journal article (Accepted)
 
