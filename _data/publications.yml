@@ -12,7 +12,7 @@ main:
     conference_short: RSC Adv.
     conference: RSC Advances, 2026.
     doi: https://doi.org/10.1039/d6ra11136j
-    notes: Journal article (Accepted)
+    notes: Journal article
 
   - title: "Frequency-Selective Base Compensation for Unconditional Stability in a 5 GHz Common-Base RF Power Amplifier"
     authors: T. A. Qavi, E. H. Niha, T. A. Joy, <strong>N. Sarker</strong>, R. H. Palash
